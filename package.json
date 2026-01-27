@@ -12,6 +12,7 @@
     "@hapipal/haute-couture": "4.x.x",
     "@hapipal/schmervice": "^3.0.0",
     "@hapipal/schwifty": "6.x.x",
+    "bcryptjs": "^3.0.3",
     "joi": "17.x.x",
     "objection": "2.x.x"
   },
