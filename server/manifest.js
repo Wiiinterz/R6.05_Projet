@@ -31,6 +31,9 @@ module.exports = new Confidence.Store({
     register: {
         plugins: [
             {
+                plugin: '@hapi/jwt'
+            },
+            {
                 plugin: '../lib', // Main plugin
                 options: {}
             },
