@@ -48,7 +48,7 @@ module.exports = new Confidence.Store({
                             client: 'sqlite3',
                             useNullAsDefault: true,     // Suggested for sqlite3
                             connection: {
-                                filename: ':memory:'
+                                filename: './user.db'
                             },
                             migrations: {
                                 stub: Schwifty.migrationsStubPath
