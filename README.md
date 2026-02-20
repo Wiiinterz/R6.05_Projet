@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # iut-project
 
 ## Présentation
@@ -55,3 +56,6 @@ Pour tester les routes admin, passez un utilisateur en `admin` dans la DB SQLite
 ## Swagger
 Accès à `http://localhost:3000/documentation`.
 Cliquez sur "Authorize" et utilisez `Bearer <token>`.
+=======
+# R6.05_Projet
+>>>>>>> f05fb815f8a8b2994485ff6156f7c36ff06156d2
