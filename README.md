@@ -1,39 +1,39 @@
-<<<<<<< HEAD
-# iut-project
+# Projet R6.05 - API & Interface Web
 
 ## Présentation
-API HapiJS (TP final) avec gestion des utilisateurs, authentification JWT, bibliothèque de films,
-favoris, notifications email et export CSV par "message broker".
+Ce projet est composé de deux parties :
+
+- **L'API** (backend) : qui gère les utilisateurs, l'authentification JWT, les films, les favoris, l'envoi de mails et l'export CSV.
+- **L'interface** (frontend) : qui permet d'utiliser toutes les fonctionnalités de l'API via une interface moderne.
 
 ## Installation
+
 ```bash
 npm install
 ```
 
 ## Démarrage
+
 ```bash
 npm start
 ```
 
-## Migrations
-Les migrations sont lancées automatiquement au démarrage (SQLite). Le fichier de DB est `user.db`.
+## Structure du projet
 
-## Variables d'environnement
-- `JWT_SECRET` : secret pour signer les JWT
-- `SMTP_HOST` : hôte SMTP
-- `SMTP_PORT` : port SMTP (ex: 587)
-- `SMTP_USER` : utilisateur SMTP
-- `SMTP_PASS` : mot de passe SMTP
-- `SMTP_FROM` : email expéditeur
+- `lib/` : code source de l'API (routes, modèles, services)
+- `client/` : interface web (ouvrir `index.html` dans un navigateur)
+- `user.db` : base SQLite générée automatiquement (utilisateurs, films, etc.)
 
-Si aucune config SMTP n'est fournie, l'app utilisera un compte de test Ethereal.
+**À savoir :**
+- Pour tester les routes admin, crée un utilisateur puis passe son rôle à `admin` directement dans la base (`user.db`).
 
 ## Endpoints principaux
+
 ### Public
 - `POST /user` : créer un utilisateur (envoie un mail de bienvenue)
 - `POST /user/login` : retourne un JWT
 
-### Auth (JWT)
+### Auth 
 - `GET /users`
 - `PATCH /user/{id}`
 - `DELETE /user/{id}`
@@ -43,19 +43,13 @@ Si aucune config SMTP n'est fournie, l'app utilisera un compte de test Ethereal.
 - `DELETE /movies/{id}/favorite`
 - `GET /movies/favorites`
 
-### Admin (JWT scope admin)
+### Admin 
 - `POST /movies`
 - `PATCH /movies/{id}`
 - `DELETE /movies/{id}`
 - `POST /movies/export` (export CSV envoyé par mail)
 
-## Compte admin
-Par défaut, les utilisateurs sont créés avec `role = user`.
-Pour tester les routes admin, passez un utilisateur en `admin` dans la DB SQLite (fichier `user.db`).
-
 ## Swagger
+
 Accès à `http://localhost:3000/documentation`.
 Cliquez sur "Authorize" et utilisez `Bearer <token>`.
-=======
-# R6.05_Projet
->>>>>>> f05fb815f8a8b2994485ff6156f7c36ff06156d2
